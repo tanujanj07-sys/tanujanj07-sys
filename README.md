@@ -1,16 +1,44 @@
-## Hi there 👋
+# Hi 👋, I'm Tanuja Jangilwad
 
-<!--
-**tanujanj07-sys/tanujanj07-sys** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 CST Engineering Student  
+💻 Aspiring Web Developer  
+🌱 Currently learning JavaScript, Backend & APIs  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Skills
+- HTML5  
+- CSS3  
+- JavaScript  
+- Python (Basics)  
+- SQL (Basics)  
+- Git & GitHub  
+
+---
+
+## 📂 Projects
+- ✊✋✌️ Rock Paper Scissors Game  
+- 🌦️ Weather Forecast App  
+- 🍲 Goverment Scheme Portal
+-     Smart Village Development Portal
+
+---
+
+## 🎯 Currently Learning
+- Advanced JavaScript  
+- Responsive Web Design  
+- Flask (Basics)  
+- API Integration  
+
+---
+
+## 🤝 Looking For
+- Web Development Internship  
+- Frontend Developer Intern  
+
+---
+
+## 📫 Connect With Me
+- LinkedIn:linkedin.com/in/tanuja-jangilwad-61ba44339
+
+
